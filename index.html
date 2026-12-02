@@ -1,96 +1,111 @@
 <!doctype html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Orbot Neon | أوربوت أزرق نيون</title>
-<meta name="description" content="نسخة غير رسمية من Orbot بعشرة ثيمات زرقاء وإضافات جديدة.">
+<title>Orbot Neon | أوربوت نيون</title>
+<meta name="description" content="نسخة غير رسمية من Orbot: 19 ثيم بخلفيات متحركة، لوحة تحكم، جولة ترحيب بالعربي وإضافات كتير.">
 <style>
-:root{--bg:#050b1a;--card:#0c1730;--line:#173056;--blue:#2d8cff;--cyan:#38e1ff;--txt:#e8f1ff;--mut:#8ea6c9}
-*{box-sizing:border-box;margin:0}
-body{background:radial-gradient(900px 500px at 50% -100px,#0d2a63 0,transparent 70%),var(--bg);color:var(--txt);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
-a{color:var(--cyan)}
-.w{max-width:960px;margin:0 auto;padding:0 20px}
-.hero{padding:56px 0 24px;text-align:center}
-.tag{display:inline-block;border:1px solid var(--line);color:var(--cyan);padding:2px 14px;border-radius:99px;font-size:13px;background:#0a1d40}
-h1{font-size:clamp(34px,7vw,56px);line-height:1.15;margin:16px 0 10px;background:linear-gradient(90deg,#fff,var(--cyan) 60%,var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{color:var(--mut);max-width:560px;margin:0 auto 24px}
-.btn{display:inline-block;background:linear-gradient(90deg,var(--blue),var(--cyan));color:#03122b;font-weight:700;text-decoration:none;padding:14px 32px;border-radius:14px;box-shadow:0 0 28px #2d8cff66}
-.btn:hover{filter:brightness(1.1)}
-.meta{color:var(--mut);font-size:13px;margin-top:10px}
-.shots{display:flex;gap:16px;overflow-x:auto;padding:28px 20px 10px;justify-content:safe center;scroll-snap-type:x mandatory}
-.shots figure{flex:0 0 190px;scroll-snap-align:center}
-.shots img{width:100%;border-radius:22px;border:1px solid var(--line);box-shadow:0 10px 40px #0008;display:block}
-.shots figcaption{font-size:13px;color:var(--mut);text-align:center;margin-top:8px}
-.note{text-align:center;color:var(--mut);font-size:13px;padding:0 20px 8px}
-section{padding:34px 0}
-h2{font-size:24px;margin-bottom:6px}
-h2::after{content:"";display:block;width:44px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--blue),var(--cyan));margin-top:6px}
-.sub{color:var(--mut);margin:8px 0 18px}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chip{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 14px;direction:ltr;font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
-.card h3{font-size:17px;color:var(--cyan);margin-bottom:4px}
-.card p{color:var(--mut);font-size:14.5px;line-height:1.65}
-.warn{background:#1a1a0c;border:1px solid #5a4a12;border-radius:14px;padding:14px 18px;color:#f1dc9a;margin-top:16px;font-size:14.5px}
-.info{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden}
-.info td{padding:11px 16px;border-bottom:1px solid var(--line);font-size:14.5px}
-.info tr:last-child td{border:0}.info td:first-child{color:var(--mut);width:34%}
-.info td:last-child{direction:ltr;text-align:right;unicode-bidi:plaintext}
-ol{padding-inline-start:22px;color:var(--mut)}li{margin:4px 0}
-.dl{text-align:center;background:linear-gradient(180deg,#0c1f45,#091329);border:1px solid var(--line);border-radius:22px;padding:34px 20px;margin:10px 0 40px}
-footer{text-align:center;color:var(--mut);font-size:13px;padding:0 20px 40px}
+:root{--bg:#000;--s1:#0d0d0d;--s2:#161616;--line:#2a2a2a;--txt:#fff;--mut:#a3a3a3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:56px}
+nav b{font-size:18px;letter-spacing:.5px}
+nav a{color:var(--mut);text-decoration:none;font-size:14px;margin-inline-start:18px}
+nav a:hover{color:#fff}
+.hero{text-align:center;padding:84px 0 56px;background:radial-gradient(ellipse at 50% 0,#222 0,#000 65%)}
+.tag{display:inline-block;border:1px solid #444;border-radius:99px;padding:4px 16px;font-size:13px;color:var(--mut);margin-bottom:22px}
+h1{font-size:clamp(44px,9vw,88px);font-weight:900;letter-spacing:-2px;line-height:1.05}
+h1 span{color:#000;background:#fff;padding:0 .2em;border-radius:12px}
+.lead{max-width:600px;margin:22px auto 30px;color:var(--mut);font-size:18px}
+.btn{display:inline-block;background:#fff;color:#000;font-weight:800;font-size:18px;padding:15px 38px;border-radius:14px;text-decoration:none;border:2px solid #fff;transition:.2s}
+.btn:hover{background:#000;color:#fff}
+.btn.o{background:transparent;color:#fff;border-color:#444;margin-inline-start:10px;font-weight:600}
+.btn.o:hover{border-color:#fff}
+.meta{color:var(--mut);font-size:14px;margin-top:16px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:10px 0 70px}
+.stats div{padding:24px 10px;text-align:center;border-inline-end:1px solid var(--line);background:var(--s1)}
+.stats div:last-child{border:0}
+.stats b{display:block;font-size:34px;font-weight:900}
+.stats span{color:var(--mut);font-size:14px}
+section{padding:44px 0}
+h2{font-size:32px;font-weight:900;margin-bottom:6px}
+.sub{color:var(--mut);margin-bottom:26px}
+.shots{display:flex;gap:18px;overflow-x:auto;padding:6px 2px 18px;scroll-snap-type:x mandatory}
+figure{flex:0 0 220px;scroll-snap-align:start;text-align:center}
+figure img{width:100%;border-radius:26px;border:3px solid #333;display:block;filter:grayscale(1);transition:.3s}
+figure:hover img{filter:none;border-color:#fff}
+figcaption{color:var(--mut);font-size:13px;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:22px;transition:.2s}
+.card:hover{border-color:#fff;transform:translateY(-3px)}
+.card i{font-style:normal;display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;border-radius:10px;background:#fff;color:#000;font-weight:900;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:6px}
+.card p{color:var(--mut);font-size:14.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid #3a3a3a;background:var(--s1);border-radius:99px;padding:6px 16px;font-size:14px}
+.chip:hover{background:#fff;color:#000}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.step{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:22px;counter-increment:s}
+.step:before{content:counter(s);display:block;font-size:46px;font-weight:900;color:#fff;line-height:1}
+.step p{color:var(--mut);margin-top:8px}
+.warn{border:1px dashed #666;border-radius:14px;padding:16px 20px;color:#ddd;margin-top:18px;font-size:15px}
+.warn b{color:#fff}
+table{width:100%;border-collapse:collapse;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+td{padding:13px 18px;border-bottom:1px solid var(--line);background:var(--s1)}
+td:first-child{color:var(--mut);width:35%}
+tr:last-child td{border:0}
+.dl{text-align:center;background:#fff;color:#000;border-radius:26px;padding:50px 20px;margin:30px 0 60px}
+.dl h2{font-size:36px}
+.dl p{color:#444;margin:8px 0 24px}
+.dl .btn{background:#000;color:#fff;border-color:#000}
+.dl .btn:hover{background:#fff;color:#000}
+.dl a.l{color:#000;font-size:14px}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:0 20px 44px}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}.stats div:nth-child(2){border-inline-end:0}.stats div{border-bottom:1px solid var(--line)}.btn.o{margin:12px 0 0}.nav-l{display:none}}
 </style></head><body>
-<header class="hero w">
-<span class="tag">نسخة معدلة غير رسمية</span>
-<h1>Orbot Neon</h1>
-<p class="lead">تطبيق أوربوت بألوان أزرق نيون، فيه 19 ثيم بخلفيات متحركة، ولوحة تحكم، وجولة ترحيب، وإضافات كتير. يتثبت جنب أوربوت الأصلي ولا يمسحه.</p>
-<a class="btn" href="https://github.com/mekohamada5-sudo/orbot-neon-download/releases/download/v2.0/Orbot-Neon-arm64.apk">تحميل ملف APK</a>
-<p class="meta">39 ميجا · arm64 · الإصدار 2.0</p>
-</header>
-<div class="shots">
-<figure><img src="img/electric.jpg" alt="الشاشة الرئيسية بثيم Electric Blue"><figcaption>Electric Blue</figcaption></figure>
-<figure><img src="img/material.jpg" alt="الشاشة الرئيسية بثيم Material Blue"><figcaption>Material Blue</figcaption></figure>
-<figure><img src="img/picker.jpg" alt="قائمة اختيار الثيم"><figcaption>اختيار الثيم</figcaption></figure>
-<figure><img src="img/kindness.jpg" alt="شاشة وضع اللطف"><figcaption>وضع اللطف</figcaption></figure>
-</div>
-<p class="note">لقطات حقيقية من موبايل المستخدم. الوحش الصغير لسه رمادي ولم يتلون بالأزرق.</p>
+<nav><div class="w"><b>ORBOT NEON</b><span class="nav-l"><a href="#features">الميزات</a><a href="#themes">الثيمات</a><a href="#install">التثبيت</a><a href="#notes">ملاحظات</a></span></div></nav>
+<header class="hero"><div class="w">
+<span class="tag">نسخة معدلة غير رسمية · الإصدار 2.1</span>
+<h1>Orbot <span>Neon</span></h1>
+<p class="lead">أوربوت بتصميم جديد: 19 ثيم بخلفيات متحركة، لوحة تحكم، جولة ترحيب بالعربي وإضافات كتير. يتثبت جنب أوربوت الأصلي.</p>
+<a class="btn" href="https://github.com/mekohamada5-sudo/orbot-neon-download/releases/download/v2.1/Orbot-Neon-arm64.apk">تحميل ملف APK</a><a class="btn o" href="#features">الميزات</a>
+<p class="meta">ملف APK مباشر · arm64 · حوالي 39 ميجا</p>
+</div></header>
 <main class="w">
-<section><h2>19 ثيم</h2><p class="sub">اختار الثيم من تبويب المزيد. التغيير يطبق على التطبيق كله.</p>
-<div class="chips"><span class="chip">Neon Cyan (AMOLED)</span><span class="chip">Electric Blue</span><span class="chip">Glass Blue</span><span class="chip">Tron Grid</span><span class="chip">Arctic Light</span><span class="chip">Deep Ocean</span><span class="chip">Hologram HUD</span><span class="chip">Navy Flat</span><span class="chip">Blue Violet</span><span class="chip">Material Blue</span><span class="chip">Brown</span><span class="chip">Hacker Terminal</span><span class="chip">Gold</span><span class="chip">Silver</span><span class="chip">Black &amp; White</span><span class="chip">Pastel</span><span class="chip">Minimal</span><span class="chip">Brutalist</span><span class="chip">Glass</span></div>
-<div class="warn">Arctic Light هو الثيم الفاتح الوحيد، وممكن تلاقي فيه نص صعب القراءة في بعض الشاشات.</div></section>
-<section><h2>الجديد في النسخة 2.0</h2><p class="sub">أغلبها في تبويب المزيد.</p>
+<div class="stats"><div><b>19</b><span>ثيم</span></div><div><b>16+</b><span>ميزة جديدة</span></div><div><b>2</b><span>لغة: عربي وإنجليزي</span></div><div><b>0</b><span>إعلانات</span></div></div>
+<section><h2>لقطات من التطبيق</h2><p class="sub">من النسخة الأولى على موبايل حقيقي. اسحب لليسار. مرر عليها لترى الألوان.</p>
+<div class="shots">
+<figure><img src="img/electric.jpg" alt="Electric Blue"><figcaption>Electric Blue</figcaption></figure>
+<figure><img src="img/material.jpg" alt="Material Blue"><figcaption>Material Blue</figcaption></figure>
+<figure><img src="img/picker.jpg" alt="اختيار الثيم"><figcaption>اختيار الثيم</figcaption></figure>
+<figure><img src="img/kindness.jpg" alt="وضع اللطف"><figcaption>وضع اللطف</figcaption></figure>
+</div></section>
+<section id="features"><h2>الميزات</h2><p class="sub">أغلبها في تبويب المزيد.</p>
 <div class="grid">
-<div class="card"><h3>جولة ترحيب</h3><p>شرح خطوة بخطوة بالعربي مع زر تخطي. تعاد من المزيد.</p></div>
-<div class="card"><h3>لوحة تحكم</h3><p>دائرة حالة متحركة، المراحل الثلاث، السرعة، دولة الخروج، ورسوم للحركة.</p></div>
-<div class="card"><h3>خلفية متحركة لكل ثيم</h3><p>مرسومة بالكود، بدون صور خارجية.</p></div>
-<div class="card"><h3>جدولة واتصال تلقائي</h3><p>تشغيل وإيقاف بمواعيد، واتصال على الواي فاي المفتوح.</p></div>
-<div class="card"><h3>البريدجز</h3><p>مفضلة، أسرع بريدج، مشاركة QR.</p></div>
-<div class="card"><h3>فحص تسريب DNS وعارض السجلات</h3><p>بحث وتصدير ومسح تلقائي.</p></div>
-<div class="card"><h3>المواقع المزارة (اختياري)</h3><p>مقفول افتراضياً. يعرض أسماء النطاقات فقط، محلياً، مع مسح تلقائي. لا يعرض محتوى الصفحات.</p></div>
-</div>
-<div class="warn">النسخة 2.0 اتبنت ولم تتجرب على موبايل حقيقي. قاطع الإنترنت يفتح إعدادات VPN الدائم في أندرويد فقط. الاتصال التلقائي على الواي فاي يعمل والتطبيق شغال، وكشف الشبكة المفتوحة يحتاج أندرويد 12 أو أحدث.</div></section>
-<section><h2>الإضافات الأولى</h2><p class="sub">أغلبها في تبويب المزيد.</p>
-<div class="grid">
-<div class="card"><h3>عداد الوقت والسرعة</h3><p>المدة وسرعة التنزيل والرفع وإجمالي البيانات في الشاشة الرئيسية. الأرقام لشبكة الجهاز كله وليس لتور وحده.</p></div>
-<div class="card"><h3>فحص الـ IP والدولة</h3><p>يفحص عبر تور ويقولك الـ IP والدولة وهل أنت على تور. لازم تكون متصل.</p></div>
-<div class="card"><h3>اختبار البريدجز</h3><p>تلصق سطور البريدجز ويجرب الاتصال بكل عنوان ويعرض الزمن بالمللي ثانية.</p></div>
-<div class="card"><h3>إعادة اتصال تلقائي</h3><p>يعيد الاتصال تلقائياً عند تغير الشبكة. شغال افتراضياً ويمكن إيقافه.</p></div>
-<div class="card"><h3>زر بانيك</h3><p>بعد تأكيد منك يفصل تور ويمسح سجل أوربوت ويقفل التطبيق.</p></div>
-<div class="card"><h3>تصدير واستيراد الإعدادات</h3><p>ملف JSON. الحقول اللي اسمها فيه password أو secret وسجل الخدمة لا تُصدَّر.</p></div>
-<div class="card"><h3>ودجت الشاشة الرئيسية</h3><p>اسمه Orbot quick actions، فيه زر هوية جديدة وزر بانيك.</p></div>
-</div>
-<div class="warn">(النسخة 1.0) الثيمات وقائمة الاختيار اتشافت على موبايل حقيقي. باقي الإضافات اتبنت لكن لم تتجرب كلها بعد، وإعادة الاتصال التلقائي والودجت لم تتجرب عند تغير شبكة فعلي.</div></section>
-<section><h2>معلومات التثبيت</h2><br>
-<table class="info">
-<tr><td>المعالج</td><td>arm64 (أغلب الموبايلات)</td></tr>
-<tr><td>التوقيع</td><td>تجريبي (debug)</td></tr>
-<tr><td>اسم الحزمة</td><td>org.torproject.android.debug</td></tr>
-<tr><td>الأساس</td><td>Orbot by Guardian Project (GPL)</td></tr></table>
-<div class="warn">فعّل التثبيت من مصادر غير معروفة. قد يحذّرك Play Protect لأن الملف ليس من المتجر. هذه نسخة غير رسمية.</div></section>
-<div class="dl"><h2 style="display:inline-block">حمّل الملف</h2>
-<ol style="display:inline-block;text-align:start;margin:14px 0"><li>اضغط الزر وحمّل الـ APK.</li><li>افتحه من التنزيلات ووافق على التثبيت.</li><li>جرب الثيمات من تبويب المزيد.</li></ol><br>
-<a class="btn" href="https://github.com/mekohamada5-sudo/orbot-neon-download/releases/download/v2.0/Orbot-Neon-arm64.apk">تحميل ملف APK</a>
-<p class="meta"><a href="https://github.com/mekohamada5-sudo/orbot-neon-download/releases/tag/v2.0">صفحة الإصدار على GitHub</a></p></div>
+<div class="card"><i>1</i><h3>جولة ترحيب</h3><p>شرح بخطوات بالعربي مع زر تخطي، وتقدر تعيدها من المزيد.</p></div>
+<div class="card"><i>2</i><h3>لوحة تحكم</h3><p>دائرة حالة متحركة، المراحل الثلاث، السرعة، دولة الخروج ورسوم للحركة.</p></div>
+<div class="card"><i>3</i><h3>خلفيات متحركة</h3><p>لكل ثيم خلفية مرسومة بالكود. فيه خيار في المزيد لإيقافها.</p></div>
+<div class="card"><i>4</i><h3>جدولة واتصال تلقائي</h3><p>تشغيل وإيقاف بمواعيد، واتصال على الواي فاي المفتوح.</p></div>
+<div class="card"><i>5</i><h3>البريدجز</h3><p>مفضلة، اختيار الأسرع، اختبار الزمن، ومشاركة بـ QR.</p></div>
+<div class="card"><i>6</i><h3>فحص تسريب DNS</h3><p>واختبار الـ IP والدولة عبر تور.</p></div>
+<div class="card"><i>7</i><h3>السجلات</h3><p>عارض بحث وتصدير، ومسح تلقائي عند الفصل.</p></div>
+<div class="card"><i>8</i><h3>المواقع المزارة</h3><p>اختياري ومقفول افتراضياً. أسماء النطاقات فقط، محلياً، مع مسح تلقائي.</p></div>
+<div class="card"><i>9</i><h3>التطبيقات والدول</h3><p>إعدادات جاهزة لكل تطبيق ودول خروج مفضلة.</p></div>
+<div class="card"><i>10</i><h3>الإشعار والودجت</h3><p>السرعة والمدة في الإشعار، وودجت هوية جديدة وبانيك.</p></div>
+</div></section>
+<section id="themes"><h2>19 ثيم</h2><p class="sub">اختار من المزيد. التغيير يطبق على التطبيق كله.</p>
+<div class="chips"><span class="chip">Neon Cyan</span><span class="chip">Electric Blue</span><span class="chip">Glass Blue</span><span class="chip">Tron Grid</span><span class="chip">Arctic Light</span><span class="chip">Deep Ocean</span><span class="chip">Hologram HUD</span><span class="chip">Navy Flat</span><span class="chip">Blue Violet</span><span class="chip">Material Blue</span><span class="chip">Brown</span><span class="chip">Hacker Terminal</span><span class="chip">Gold</span><span class="chip">Silver</span><span class="chip">Black &amp; White</span><span class="chip">Pastel</span><span class="chip">Minimal</span><span class="chip">Brutalist</span><span class="chip">Glass</span></div></section>
+<section id="install"><h2>التثبيت</h2><p class="sub">ثلاث خطوات.</p>
+<div class="steps"><div class="step"><h3>حمّل</h3><p>اضغط زر التحميل لتنزيل ملف الـ APK.</p></div><div class="step"><h3>اسمح</h3><p>فعّل التثبيت من مصادر غير معروفة لمتصفحك.</p></div><div class="step"><h3>ثبّت</h3><p>افتح الملف من التنزيلات ووافق. ممكن يحذرك Play Protect لأنه ليس من المتجر.</p></div></div>
+<br><table><tr><td>المعالج</td><td>arm64 (أغلب الموبايلات)</td></tr><tr><td>التوقيع</td><td>تجريبي (debug)</td></tr><tr><td>اسم الحزمة</td><td>org.torproject.android.debug</td></tr><tr><td>الأساس</td><td>Orbot by Guardian Project (GPL)</td></tr></table></section>
+<section id="notes"><h2>ملاحظات صريحة</h2><p class="sub">اللي لازم تعرفه قبل ما تجرب.</p>
+<div class="warn"><b>لم تُجرب كلها على موبايل حقيقي.</b> اللي اتجرب فعلاً على موبايل: الثيمات وقائمة الاختيار في النسخة الأولى. باقي الميزات اتبنت وتحتاج تجربة.</div>
+<div class="warn"><b>قاطع الإنترنت</b> يفتح إعدادات VPN الدائم في أندرويد فقط. <b>الاتصال التلقائي</b> على الواي فاي يعمل والتطبيق شغال، وكشف الشبكة المفتوحة يحتاج أندرويد 12 أو أحدث. <b>الجدولة</b> ممكن النظام يمنعها.</div></section>
+<div class="dl"><h2>جاهز؟</h2><p>ملف واحد، تثبيت مباشر، جنب أوربوت الأصلي.</p>
+<a class="btn" href="https://github.com/mekohamada5-sudo/orbot-neon-download/releases/download/v2.1/Orbot-Neon-arm64.apk">تحميل ملف APK</a>
+<p style="margin:18px 0 0"><a class="l" href="https://github.com/mekohamada5-sudo/orbot-neon-download/releases/tag/v2.1">صفحة الإصدار على GitHub</a></p></div>
 </main>
-<footer>مبني على كود Orbot. لم يُرفع إلى أي متجر.</footer>
+<footer>مبني على كود Orbot. غير مرفوع إلى أي متجر.</footer>
 </body></html>
